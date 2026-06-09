@@ -1,0 +1,25 @@
+# Entorno — NUNCA subir al repo
+backend/.env
+frontend/.env
+.env
+*.env
+
+# Dependencias
+backend/node_modules/
+frontend/node_modules/
+
+# Base de datos SQLite local
+backend/database.sqlite
+backend/*.sqlite
+
+# Logs
+backend/backend.log
+backend/backend.err
+*.log
+
+# Build frontend
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
